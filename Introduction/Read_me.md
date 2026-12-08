@@ -22,7 +22,7 @@ Penetration testing can primarily be classified from two perspectives: `1.` **Ba
 - Gray-Box Testing
 
 ### Phase of Penetration Testing
-**`1.` Information Gathering**
+**`1.` __Information Gathering__**
 - Passive Information Gathering
   - OSINT
 - Active Information Gathering
@@ -31,24 +31,24 @@ Penetration testing can primarily be classified from two perspectives: `1.` **Ba
   - Port discovery
   - Service Detection & OS Detection
 
- **`2.` Enumeration**
+ **`2.` __Enumeration__**
  - Service Enumeration
  - User Enumeration
  - Shares Enumeration
 
-**`3.` Vulnerability Assessment**
+**`3.` __Vulnerability Assessment__**
 - Vulnerability Analysis & Threat Modeling
 
-**`4.` Initial Access**
+**`4.` __Initial Access__**
 - Exploitation
 
-**`5.` Post Exploitation**
+**`5.` __Post Exploitation__**
 - Local Enumeration
 - Privilege Escalation
 - Credential Access
 - Persistence
 - Lateral Movement
 
-**`6.` Reporting**
+**`6.` __Reporting__**
 - Report Writing
 - Remidiation
